@@ -40,9 +40,6 @@ Goal: Maintain a single source of truth in Matrix, with Redux serving as a light
 Effective logging is critical for debugging and monitoring, but it must be controlled and purposeful.
 
 - **Avoid Console Logs**: Discourage use of `console.log` for debugging. Remove them before merging code.
-- **Logging Library**: Use a dedicated logging library (e.g., `winston`, `pino`) for all application logs.
-  - Logs should be structured (e.g., key-value pairs) for easier parsing and analysis.
-  - Include a feature flag to enable/disable logs dynamically (disabled by default in production).
 - **Sentry Integration**:
   - Leverage Sentry for comprehensive error tracking.
   - Capture all unhandled exceptions and key handled errors with sufficient context (e.g., user ID, action, stack trace).
