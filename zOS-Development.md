@@ -1,0 +1,1 @@
+[Repo Guidelines and Goals](https://github.com)
