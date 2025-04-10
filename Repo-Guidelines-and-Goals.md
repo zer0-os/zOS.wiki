@@ -1,5 +1,3 @@
-# Repo Guidelines and Goals
-
 This document outlines the standards and practices for maintaining and evolving our codebase. It serves as a guide for developers to ensure consistency, quality, and scalability. Specific sections below detail key areas of the codebase and our approach to maintaining them.
 
 ## General Codebase Standards
