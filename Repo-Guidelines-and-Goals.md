@@ -28,9 +28,8 @@ We use the `matrix-js-sdk` for real-time communication and collaboration feature
 - **MatrixAdapter Class**:
   - All transformations from Matrix state to Redux state must be encapsulated in a `MatrixAdapter` class.
   - This class should handle mapping, filtering, or formatting Matrix data into a Redux-compatible structure.
-  - Keep logic centralized and reusable within `MatrixAdapter` to ensure consistency.
 - **Guidelines**:
-  - Minimize direct Redux state mutations; prefer dispatching actions that trigger Matrix updates first.
+  - Minimize direct Redux state mutations; prefer syncing data from Matrix as it maintains the correct state internally.
   - Ensure UI updates reflect Matrix state changes promptly and accurately.
 
 Goal: Maintain a single source of truth in Matrix, with Redux serving as a lightweight, reactive layer for the UI.
