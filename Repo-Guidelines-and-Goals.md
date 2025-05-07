@@ -53,9 +53,10 @@ Goal: Provide actionable insights into application behavior without cluttering t
 ## Component Structure
 
 Components should be lightweight, focused, and closely tied to the UI they render.
-All new components should be function components that utilize hooks.
-"Container" components that are wired up to redux should be aggressively refactored to function components to optimize re-renders.
 
+- **Legacy changes**:
+  - All new components should be function components that utilize hooks.
+  - "Container" components that are wired up to redux should be aggressively refactored to function components to optimize re-renders.
 - **State Access**:
   - Use Redux hooks (`useSelector`, `useDispatch`) to read and update state.
   - Read state as close as possible to where it’s displayed to minimize prop drilling and improve traceability.
@@ -67,6 +68,25 @@ All new components should be function components that utilize hooks.
   - Avoid complex logic in components; delegate to utilities, adapters, or Redux thunks/sagas.
 
 Goal: Build predictable, maintainable components that reflect Redux state accurately and efficiently.
+
+## File structure
+
+Files should be named and organized in a way that makes the code base easy to follow and quick to search. The name of the file should clearly state what is inside of it, this will help us keep the files clean and organized. There is little friction to adding multiple components or functions to a file called `index` because it already doesn't clarify what is inside of the file.
+
+- **Legacy changes**:
+  - `index` file name should be reserved for organizing directory exports.
+  - For example:
+  ```ts
+  // messenger/list/index.ts
+  
+  export { ConversationItem } from './conversation-item/conversation-item';
+  export { ConversationListPanel } from './conversation-list-panel/conversation-list-panel';
+  export { MessengerList } from './messenger-list';
+  
+  // conversations-sidekick.tsx
+  import { MessengerList, ConversationItem, etc. } from './messenger/list';
+  ```
+  Storing application code inside of `index` files makes it hard to find and inevitably ends up in the file having more than one responsibility.
 
 ## Abstractions
 
