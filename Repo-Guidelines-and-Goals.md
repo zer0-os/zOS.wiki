@@ -11,6 +11,7 @@ This document outlines the standards and practices for maintaining and evolving 
 We are actively upgrading the codebase to use TypeScript with strict mode enabled. This is a gradual process to ensure stability and correctness.
 
 - **Type Annotations**: Add explicit types to every new change or refactor. This includes function parameters, return types, variables, and state objects.
+- **Enable strictNullChecks**: This rule is currently disabled. It's a critical rule that will be necessary for us to enable in order to ensure proper typing across the codebase. Once this is enabled and the issues have been resolved, we can move onto the next step.
 - **ESLint Integration**: Once sufficient type coverage is achieved, we will enable ESLint rules to catch missing types and other issues. Regularly check for and resolve these warnings.
 - **Strict Mode Activation**: After type coverage is near-complete, enable TypeScript’s strict mode (`strict: true` in `tsconfig.json`). Perform a final sweep to address any remaining issues (e.g., implicit `any`, null/undefined checks).
 - **Approach**: Prioritize high-impact areas (e.g., state management, API integrations) and incrementally refactor legacy code as part of ongoing work.
