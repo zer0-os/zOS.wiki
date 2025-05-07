@@ -53,6 +53,8 @@ Goal: Provide actionable insights into application behavior without cluttering t
 ## Component Structure
 
 Components should be lightweight, focused, and closely tied to the UI they render.
+All new components should be function components that utilize hooks.
+"Container" components that are wired up to redux should be aggressively refactored to function components to optimize re-renders.
 
 - **State Access**:
   - Use Redux hooks (`useSelector`, `useDispatch`) to read and update state.
